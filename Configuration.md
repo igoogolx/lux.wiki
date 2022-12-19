@@ -1,6 +1,6 @@
 Lux uses JSON for configuration files. Don't edit it directly, unless you know what you're doing.
 
-```
+``` json5
 {
   //A group of proxy servers: shodowsocks or socks5
   "proxy": [],
