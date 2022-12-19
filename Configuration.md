@@ -1,6 +1,8 @@
+Lux uses JSON for configuration files. Don't edit it directly, unless you know what you're doing.
+
 ```
 {
-  #A group of proxy servers: shodowsocks or socks5
+  //A group of proxy servers: shodowsocks or socks5
   "proxy": [],
   //A group of matcher rules to determine which DNS server to use and how an ip is connected(proxy or direct)
   "rule": [
